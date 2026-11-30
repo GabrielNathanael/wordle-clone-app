@@ -14,7 +14,7 @@ export default function Footer() {
     },
     {
       name: "Website",
-      url: "https://gabrielnathanael.site/",
+      url: "https://gabrielnathanael.com/",
       icon: Globe,
     },
   ];

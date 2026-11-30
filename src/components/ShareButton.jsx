@@ -17,7 +17,7 @@ export default function ShareButton({ statuses, todayKey, attempts }) {
       )
       .join("\n");
 
-    const text = `Wordply Challenge ${todayKey}\n${attempts}/6\n\n${emojiGrid}\n\nhttps://wordply.gabrielnathanael.site/`;
+    const text = `Wordply Challenge ${todayKey}\n${attempts}/6\n\n${emojiGrid}\n\nhttps://wordply.gabrielnathanael.com/`;
 
     try {
       await navigator.clipboard.writeText(text);

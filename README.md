@@ -24,7 +24,7 @@ This project focuses on implementing core Wordle mechanics such as daily challen
 
 ## 🚀 Live Demo
 
-Check out the live app at: [wordply.gabrielnathanael.site](https://wordply.gabrielnathanael.site/)
+Check out the live app at: [wordply.gabrielnathanael.com](https://wordply.gabrielnathanael.com/)
 
 ## 🛠️ Tech Stack
 
@@ -66,4 +66,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Created by [Gabriel Nathanael](https://gabrielnathanael.site/)
+Created by [Gabriel Nathanael](https://gabrielnathanael.com/)
